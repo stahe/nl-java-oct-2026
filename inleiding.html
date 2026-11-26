@@ -1,0 +1,983 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="De taal [Java 25] leren">
+      
+      
+        <meta name="author" content="Serge Tahé">
+      
+      
+        <link rel="canonical" href="https://stahe.github.io/nl-java-oct-2026/inleiding.html">
+      
+      
+        <link rel="prev" href="index.html">
+      
+      
+        <link rel="next" href="de-ontwikkelomgeving-inrichten.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>1. Inleiding - De taal [Java 25] leren</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/focus.css">
+    
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EBZC3JVJNR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    var siteName = "De taal [Java 25] leren";
+    gtag('config', 'G-EBZC3JVJNR', {
+        'page_title': siteName
+    });
+  </script>
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#1-inleiding" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="De taal [Java 25] leren" class="md-header__button md-logo" aria-label="De taal [Java 25] leren" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            De taal [Java 25] leren
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              1. Inleiding
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar donkere modus"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Overschakelen naar donkere modus" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="blue" data-md-color-accent="purple"  aria-label="Overschakelen naar lichte modus"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Overschakelen naar lichte modus" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://stahe.github.io/nl-java-oct-2026" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="De taal [Java 25] leren" class="md-nav__button md-logo" aria-label="De taal [Java 25] leren" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    De taal [Java 25] leren
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://stahe.github.io/nl-java-oct-2026" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Welkom
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Inleiding
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="inleiding.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Inleiding
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#11-java-van-1995-tot-2026" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1. Java van 1995 tot 2026
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-inhoud-van-het-document" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2. Inhoud van het document
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-de-rode-draad-de-berekening-van-de-inkomstenbelasting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3. De rode draad: de berekening van de inkomstenbelasting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-voorbeelden" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4. Voorbeelden
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-bronnen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5. Bronnen
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="de-ontwikkelomgeving-inrichten.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. De ontwikkelomgeving inrichten
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="de-basis-van-de-taal-java.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. De basis van de taal Java
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="klassen-records-interfaces.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Klassen, records, interfaces
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="veelgebruikte-java-klassen.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Veelgebruikte Java-klassen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="gelaagde-architecturen.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Gelaagde architecturen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functionele-interfaces-lambdas-en-gebeurtenissen.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Functionele interfaces, lambda's en gebeurtenissen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="uitvoeringsthreads.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. Uitvoeringsthreads
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="asynchroon-programmeren.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Asynchroon programmeren
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="databases-benaderen-met-jdbc.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Databases benaderen met JDBC
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="hibernate.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. Hibernate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="webprogrammeren.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. Webprogrammeren
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="webservices.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. Webservices
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="verder-lezen.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Verder lezen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="bijlagen.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15. Bijlagen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="1-inleiding">1. <span style="color: #2e74b5">Inleiding</span></h1>
+<p>De pdf van dit document staat <a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQAKSdLhk2kTSotVJOJ3XOG6AawnxuRxhaIvWtKoUTZoPL0?e=tLCkog"><u><span style="color: #0563c1">HIER</span></u></a>.</p>
+<p>De code van dit document staat <a href="https://1drv.ms/u/c/f53a919f43d27eb5/IQBcYThELzomT495l3WIf6LCAQOGkT-byzjqUYMpP4_VWLI?e=ImgA5f"><u><span style="color: #0563c1">HIER</span></u></a>.</p>
+<p>Dit document is een product van Claude, de AI van Anthropic. Het is de Java-port van de cursus <a href="https://stahe.github.io/nl-csharp-oct-2026/"><u><span style="color: #0563c1">“C# 14 leren met .NET 10</span></u></a>” (oktober 2026), die zelf een herschrijving is van de cursus <a href="https://stahe.github.io/nl-csharp-mai-2008/"><u><span style="color: #0563c1">“De taal C# versie 3.0 leren met .NET 3.5</span></u></a> die Serge Tahé in mei 2008 schreef. Het behoudt de opzet, de voorbeelden en de rode draad van die cursus en schrijft ze om naar modern Java:</p>
+<ul>
+<li>het document gebruikt <strong>Java 25</strong> (september 2025), de nieuwste <strong>versie met langetermijnondersteuning</strong> van Java (LTS), en presenteert in alle hoofdstukken de nieuwe mogelijkheden van de taal, van de compacte bronbestanden van Java 25 tot de virtuele threads van Java 21, inclusief records, sealed classes en pattern matching;</li>
+<li>waar de twee talen van elkaar verschillen, vertaalt het document niet louter: C#-properties, structs, operatoroverloading en delegates bestaan niet in Java, dat eigen oplossingen kent (getters, records, functionele interfaces); omgekeerd kent Java concepten die alleen daar voorkomen, zoals <strong>checked exceptions</strong> en <strong>virtuele threads</strong>, en die worden uitgebreid behandeld;</li>
+<li>twee hoofdstukken hebben een andere insteek: asynchroon programmeren, dat Java aanpakt met de klasse <em>[CompletableFuture]</em> en virtuele threads in plaats van met de <em>[async]</em> / <em>[await]</em> trefwoorden, en de object-relationele mapping, verzorgd door <strong>Hibernate</strong>, de meestgebruikte ORM in de Java-wereld;</li>
+<li>de bibliotheken zijn die welke momenteel in Java worden gebruikt: <em>[JUnit 6]</em> voor tests, <em>[Spring Framework 7]</em> voor dependency injection, <em>[Jackson 3]</em> voor JSON, het stuurprogramma <em>[MySQL Connector/J]</em> voor JDBC, <em>[Hibernate 7]</em> en <em>[Spring Boot 4]</em> voor webservices; de projecten worden gebouwd met <em>[Maven]</em>.</li>
+</ul>
+<p>Dit document is geen uitputtende cursus. Net als de cursussen waarvan het is afgeleid, is het bedoeld voor mensen die al kunnen programmeren en de basis van Java willen leren. Het werkt met voorbeelden: meer dan tweehonderd programma’s (meer dan driehonderd Java-bestanden), de meeste kort, met commentaar per regel.</p>
+<h2 id="11-java-van-1995-tot-2026">1.1. <span style="color: #2e74b5">Java van 1995 tot 2026</span></h2>
+<p>Java werd in mei 1995 uitgebracht door Sun Microsystems. Het berust op een idee dat de sleutel tot het succes is geweest: de compiler <em>[javac]</em> produceert geen machinecode maar een tussencode, <strong>bytecode</strong>, opgeslagen in <em>[.class]</em>-bestanden, die de <strong>Java Virtual Machine</strong> (de JVM, “Java Virtual Machine”) uitvoert door ze tijdens het draaien te compileren naar machinecode. Eén gecompileerd programma kan zo op Windows, Linux of macOS draaien: “write once, run anywhere”. De talen Kotlin, Scala en Groovy produceren eveneens bytecode en gebruiken dezelfde bibliotheken.</p>
+<p>Belangrijke mijlpalen:</p>
+<ul>
+<li><strong>2006–2007: OpenJDK</strong>. Sun gaf de broncode van Java vrij onder een opensourcelicentie (JDK). Alle huidige Java-distributies zijn gebouwd op basis van OpenJDK;</li>
+<li><strong>2010: Oracle</strong> neemt Sun over en wordt de belangrijkste bijdrager aan Java;</li>
+<li><strong>2014: Java 8</strong>, een keerpunt: lambda-expressies, Stream-API, de nieuwe API voor datum en tijd. Veel programma’s in productie zijn nog steeds in deze stijl geschreven;</li>
+<li><strong>Sinds 2017 (Java 9)</strong>: verschijnt er <strong>elke zes maanden</strong>, in maart en september, een nieuwe versie van Java. Sommige versies hebben <strong>langetermijnondersteuning</strong> (LTS, “Long-Term Support”): Java 11 (2018), 17 (2021), 21 (2023) en <strong>25 (september 2025)</strong>, die in dit document wordt gebruikt; vanaf Java 17 verschijnt er om de twee jaar een nieuwe versie. De overige versies worden slechts zes maanden ondersteund; nieuwe functies verschijnen vaak eerst als “previews” voordat ze in een latere versie definitief worden;</li>
+<li>De JDK wordt door verschillende leveranciers gedistribueerd, die allemaal op OpenJDK zijn gebaseerd en voor ons doel gelijkwaardig zijn: Oracle, de Eclipse Foundation (<strong>Eclipse Temurin</strong>, project Adoptium), Microsoft, Amazon (Corretto) en Linux-distributies.</li>
+</ul>
+<p>De taal is sinds Java 8 sterk geëvolueerd. De volgende tabel vat de belangrijkste nieuwe functies samen die in dit document worden behandeld en geeft aan in welk hoofdstuk ze voorkomen:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Versie</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Jaar</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Belangrijkste nieuwe functies</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Hoofdstuk</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Java 8</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2014</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">lambda-expressies, methodereferenties, Stream-API, interfacemethoden, <i><b>[default]</b></i>, <i>[java.time]</i>, <i>[CompletableFuture]</i></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">5, 7, 9</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Java 9</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2017</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">modules (JPMS), <i>[jshell]</i>, onveranderlijke collecties <i><b>[List.of]</b></i>, <i><b>[Map.of]</b></i></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2, 4, 5</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Java 10</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2018</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">typeafleiding voor lokale variabelen <i><b>[var]</b></i></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">3</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Java 11</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2018</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">HTTP-client <i>[java.net.http.HttpClient]</i>, rechtstreekse uitvoering van een bronbestand <i><b>[java File.java]</b></i>, methoden <i><b>[strip]</b></i>, <i><b>[repeat]</b></i>, <i><b>[lines] </b></i>voor strings</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2, 5, 12</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Java 14</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2020</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">expressies met <i><b>[switch] </b></i>(<i><b>[case -&gt;]</b></i>, <i><b>[yield]</b></i>), gedetailleerde meldingen voor <i>[NullPointerException]</i></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">3, 4</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Java 15</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2020</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">tekstblokken <i><b>[&quot;&quot;&quot;]</b></i></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">3</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Java 16</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2021</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">records, patroonfiltering met <i><b>[instanceof]</b></i></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">4</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Java 17</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2021</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">sealed classes en interfaces (<i><b>[sealed]</b></i>, <i><b>[permits]</b></i>)</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">4</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Java 18</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2022</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">UTF-8 als standaardcodering</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">5</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Java 21</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2023</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">virtuele threads, gesequentieerde collecties, patroonfiltering in <i><b>[switch]</b></i>, recordpatronen</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">3, 4, 5, 8, 9</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Java 22</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2024</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">anonieme variabelen en parameters <i><b>[_]</b></i>, programma’s starten vanuit meerdere bronbestanden</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">3, 4, 7</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Java 24</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2025</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">tussenliggende stream-bewerkingen (<i>[Gatherers]</i>)</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">5, 7</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Java 25</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2025</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">compacte bronbestanden en instantiemethoden (<i><b>[main]</b></i>), klasse (<i>[IO]</i>), module-imports, scoped values (<i>[ScopedValue]</i>)</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2, 3, 8</div></td></tr></table>
+
+<p>Wat bibliotheken en tools betreft, zijn de gepresenteerde nieuwigheden: de <em>[Maven]</em>-buildtool, moderne collecties, de Stream-API, de bestands-API [java.nio.file], de klassen <em>[java.util.concurrent]</em>, de HTTP-client van Java 11 en de belangrijkste frameworks van het ecosysteem: JUnit, Spring, Jackson, Hibernate en Spring Boot.</p>
+<h2 id="12-inhoud-van-het-document">1.2. <span style="color: #2e74b5">Inhoud van het document</span></h2>
+<p>Het document bevat de volgende hoofdstukken:</p>
+<ul>
+<li><strong>Hoofdstuk 2</strong>: de ontwikkelomgeving inrichten (JDK 25, IntelliJ IDEA of VS Code, Maven, de opdrachten <em>[java]</em> en <em>[javac]</em>);</li>
+<li><strong>Hoofdstuk 3</strong>: basisprincipes van de taal (typen, operatoren, controlestructuren, checked en unchecked exceptions, enumeraties, parameteroverdracht);</li>
+<li><strong>Hoofdstuk 4</strong>: klassen, records, interfaces, overerving, sealed classes, generics, packages, pattern matching;</li>
+<li><strong>Hoofdstuk 5</strong>: veelgebruikte Java-klassen: strings, arrays, collecties, Stream-API, tekst- en binaire bestanden, JSON met Jackson, reguliere expressies;</li>
+<li><strong>Hoofdstuk 6</strong>: gelaagde architecturen, unittests met JUnit 6 en dependency injection met Spring;</li>
+<li><strong>Hoofdstuk 7</strong>: functionele interfaces, lambda-expressies en gebeurtenissen;</li>
+<li><strong>Hoofdstuk 8</strong>: threads, synchronisatie en virtuele threads;</li>
+<li><strong>Hoofdstuk 9</strong>: asynchroon programmeren met <em>[CompletableFuture]</em> en virtuele threads;</li>
+<li><strong>Hoofdstuk 10</strong>: databasetoegang met JDBC;</li>
+<li><strong>Hoofdstuk 11</strong>: Hibernate;</li>
+<li><strong>Hoofdstuk 12</strong>: webprogrammeren (TCP/IP, TCP-clients en -servers, HTTP met <em>[HttpClient]</em>);</li>
+<li><strong>Hoofdstuk 13</strong>: webservices met Spring Boot;</li>
+<li><strong>Hoofdstuk 14</strong>: verder gaan;</li>
+<li><strong>Bijlagen</strong>: Laragon en MySQL installeren, de gebruikte Maven-afhankelijkheden.</li>
+</ul>
+<h2 id="13-de-rode-draad-de-berekening-van-de-inkomstenbelasting">1.3. <span style="color: #2e74b5">De rode draad: de berekening van de inkomstenbelasting</span></h2>
+<p>In het hele document keert hetzelfde probleem terug: de berekening van de inkomstenbelasting voor een belastingplichtige die alleen zijn loon hoeft op te geven. Het gebruikte belastingtarief is het oorspronkelijke (inkomen 2003): het is niet meer actueel, maar volstaat voor ons doel, namelijk dezelfde applicatie op verschillende manieren schrijven. Het wordt in negen versies uitgewerkt:</p>
+<table class="odt-table" style="border-collapse: collapse; width: 100%; margin-bottom: 1em;"><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Versie</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Hoofdstuk</b></div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0"><b>Inhoud</b></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">1</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">3</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Eén programma: gevalideerde invoer, berekening, weergave</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">2</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">4</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">Klassen en interfaces: <i>[TaxBracket], [ITax], [AbstractTax], [HardwiredTax]</i></div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">3</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">5</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">berekeningsgegevens gelezen uit een tekstbestand of een JSON-bestand</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">4</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">6</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">een gelaagde architectuur (<i>[dao]</i>, <i>[business]</i>, <i>[ui]) </i>binnen één programma</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">5</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">6</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">één Maven-module per laag, unittests en integratie van de lagen via dependency injection</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">6</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">10</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">een <i>[dao]</i>-laag die gegevens uit een MySQL-database leest met JDBC</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">7</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">11</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">een <i>[dao]</i>-laag geschreven met Hibernate</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">8</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">12</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">een TCP-server voor de belastingberekening en zijn client</div></td></tr><tr><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">9</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">13</div></td><td style="border: 1px solid #ddd; padding: 8px; vertical-align: top; text-align: left;"><div style="margin:0 0 0.5em 0">een REST-webservice voor de belastingberekening, een consoleclient en een webclient</div></td></tr></table>
+
+<p>Vanaf versie 5 <strong>hergebruiken</strong> de volgende versies de lagen van versie 5 en vervangen ze alleen de laag die is gewijzigd: dat is precies het nut van de gelaagde architectuur uit hoofdstuk 6.</p>
+<h2 id="14-voorbeelden">1.4. <span style="color: #2e74b5">Voorbeelden</span></h2>
+<p>De code in dit document is georganiseerd in één map met de naam <em>[java-oct-2026]</em>, met één submap per hoofdstuk:</p>
+<div class="highlight"><table class="highlighttable"><tr><td class="linenos"><div class="linenodiv"><pre><span></span><span class="normal"><a href="#__codelineno-0-1"> 1</a></span>
+<span class="normal"><a href="#__codelineno-0-2"> 2</a></span>
+<span class="normal"><a href="#__codelineno-0-3"> 3</a></span>
+<span class="normal"><a href="#__codelineno-0-4"> 4</a></span>
+<span class="normal"><a href="#__codelineno-0-5"> 5</a></span>
+<span class="normal"><a href="#__codelineno-0-6"> 6</a></span>
+<span class="normal"><a href="#__codelineno-0-7"> 7</a></span>
+<span class="normal"><a href="#__codelineno-0-8"> 8</a></span>
+<span class="normal"><a href="#__codelineno-0-9"> 9</a></span>
+<span class="normal"><a href="#__codelineno-0-10">10</a></span>
+<span class="normal"><a href="#__codelineno-0-11">11</a></span>
+<span class="normal"><a href="#__codelineno-0-12">12</a></span>
+<span class="normal"><a href="#__codelineno-0-13">13</a></span></pre></div></td><td class="code"><div><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1"></a>java-oct-2026/
+<a id="__codelineno-0-2" name="__codelineno-0-2"></a>├── 02-installation/       first program, first Maven projects
+<a id="__codelineno-0-3" name="__codelineno-0-3"></a>├── 03-basics/             Basics01.java to Basics31.java, Tax1.java
+<a id="__codelineno-0-4" name="__codelineno-0-4"></a>├── 04-classes/            Classes01.java to Classes26.java, multi-file programs, TaxV2
+<a id="__codelineno-0-5" name="__codelineno-0-5"></a>├── 05-classes-java/       strings, arrays, collections, Stream API, files, JSON, regex, TaxV3
+<a id="__codelineno-0-6" name="__codelineno-0-6"></a>├── 06-architectures/      DemoTests, TaxV4, TaxV5 (layers, tests, dependency injection)
+<a id="__codelineno-0-7" name="__codelineno-0-7"></a>├── 07-lambdas/            Lambdas01.java to Lambdas11.java
+<a id="__codelineno-0-8" name="__codelineno-0-8"></a>├── 08-threads/            Threads01.java to Threads31.java
+<a id="__codelineno-0-9" name="__codelineno-0-9"></a>├── 09-async/              Async01.java to Async26.java
+<a id="__codelineno-0-10" name="__codelineno-0-10"></a>├── 10-jdbc/               SQL scripts, jdbc project (Jdbc01 to Jdbc10), TaxV6
+<a id="__codelineno-0-11" name="__codelineno-0-11"></a>├── 11-hibernate/          Hibernate projects, TaxV7
+<a id="__codelineno-0-12" name="__codelineno-0-12"></a>├── 12-internet/           Internet01.java to Internet19, TaxV8
+<a id="__codelineno-0-13" name="__codelineno-0-13"></a>└── 13-web-services/       Spring Boot web services and their clients (WsTax, ClientWsTax: version 9)
+</code></pre></div></td></tr></table></div>
+<p>De kleine programma’s zijn <strong>compacte bronbestanden</strong>: één bestand met de naam <em>[.java]</em>, uitgevoerd met de opdracht <strong><em>[java File.java]</em></strong> (hoofdstuk 2). Programma’s met meerdere bestanden die alleen bibliotheken van de JDK gebruiken, worden op dezelfde manier gestart. Programma’s die een externe bibliotheek nodig hebben (Jackson, JUnit, Spring, het MySQL-stuurprogramma, Hibernate, Spring Boot) zijn <strong>Maven-projecten</strong> (<em>[pom.xml]</em>).</p>
+<p>Alle programma’s in dit document zijn zonder fouten of waarschuwingen gecompileerd met de compiler <em>[javac]</em> van JDK 25, met de optie <strong><em>[-Xlint:all]</em></strong> die alle waarschuwingen inschakelt, en zijn uitgevoerd met de bibliotheekversies die in de bijlage staan. De in dit document weergegeven resultaten zijn die van deze uitvoeringen. De resultaten van hoofdstuk 2 tot en met 4 zijn verkregen met de Franse taal- en landinstellingen (fr-FR), zoals op een Franse Windows-computer: opgemaakte kommagetallen worden met een decimale komma weergegeven en datums zijn in het Frans; de volgende hoofdstukken zijn uitgevoerd met Engelse instellingen (decimale punt, datums in het Engels). Twee opmerkingen:</p>
+<ul>
+<li>de foutmeldingen van de JDK (meldingen van exceptions, compilermeldingen) zijn in het Engels: de JDK biedt er geen Franse vertaling voor;</li>
+<li>de voorbeelden zijn uitgevoerd onder Linux. Meestal maakt dat geen verschil: Java is platformonafhankelijk. De weinige verschillen (bestandspaden met / in plaats van \, terminalopdrachten) worden vermeld waar ze zich voordoen.</li>
+</ul>
+<p>De resultaten van programma’s met meerdere threads, asynchrone programma’s of netwerkprogramma’s, en de gemeten uitvoeringstijden, kunnen van de ene uitvoering tot de andere verschillen: de toelichting richt zich op wat reproduceerbaar is.</p>
+<h2 id="15-bronnen">1.5. <span style="color: #2e74b5">Bronnen</span></h2>
+<p>De belangrijkste bronnen voor dit document zijn:</p>
+<ul>
+<li>de officiële Java-documentatie: de website<a href="https://dev.java/"><u><span style="color: #0563c1"> https://dev.java</span></u></a> (tutorials) en de documentatie van de Java SE 25-API: <a href="https://docs.oracle.com/en/java/javase/25/"><u><span style="color: #0563c1">https://docs.oracle.com/en/java/javase/25/</span></u></a>;</li>
+<li>de Java Enhancement Proposals (JEP, “JDK Enhancement Proposals”), die elke nieuwe functie van de taal en het platform gedetailleerd beschrijven:<a href="https://openjdk.org/jeps/0"><u><span style="color: #0563c1"> https://openjdk.org/jeps/0</span></u></a>;</li>
+<li>de documentatie van elke bibliotheek: JUnit (<a href="https://docs.junit.org/"><u><span style="color: #0563c1">https://docs.junit.org</span></u></a>), Spring (<a href="https://spring.io/projects"><u><span style="color: #0563c1">https://spring.io/projects</span></u></a>), Hibernate (<a href="https://hibernate.org/orm/documentation/"><u><span style="color: #0563c1">https://hibernate.org/orm/documentation/</span></u></a>), Jackson (<a href="https://github.com/FasterXML/jackson"><u><span style="color: #0563c1">https://github.com/FasterXML/jackson</span></u></a>);</li>
+<li>twee naslagwerken: “Effective Java” van Joshua Bloch (Addison-Wesley) en “Java Concurrency in Practice” van Brian Goetz e.a. (Addison-Wesley), die nog altijd uitstekende lectuur zijn.</li>
+</ul>
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner">
+
+      <div>
+        <a href="https://stahe.github.io" target="_blank">
+          https://stahe.github.io
+        </a>
+        <br>
+        Deze cursus, geschreven door de AI <strong>Claude</strong> van Anthropic in opdracht van <strong>Serge Tahé</strong>, wordt aan het publiek ter beschikking gesteld onder de voorwaarden van de licentie
+        <em>Creative Commons Naamsvermelding – Niet-commercieel –
+        Gelijk delen 3.0 Unported</em>.
+
+      </div>
+
+    </div>
+  </div>
+
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.indexes", "navigation.expand", "toc.integrate", "navigation.top"], "search": "assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="javascripts/focus.js"></script>
+      
+    
+  </body>
+</html>
